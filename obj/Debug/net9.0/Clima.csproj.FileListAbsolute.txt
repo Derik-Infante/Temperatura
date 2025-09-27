@@ -1,0 +1,14 @@
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\bin\Debug\net9.0\Clima.exe
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\bin\Debug\net9.0\Clima.deps.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\bin\Debug\net9.0\Clima.runtimeconfig.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\bin\Debug\net9.0\Clima.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\bin\Debug\net9.0\Clima.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\Clima.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\Clima.AssemblyInfoInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\Clima.AssemblyInfo.cs
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\Clima.csproj.CoreCompileInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\Clima.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\refint\Clima.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\Clima.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\Clima.genruntimeconfig.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Clima\obj\Debug\net9.0\ref\Clima.dll
